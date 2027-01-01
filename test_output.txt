@@ -1,0 +1,16 @@
+
+===== LAB 6: RECURSION =====
+1. Binary to Decimal
+2. Tower of Hanoi
+3. Compare Fibonacci
+4. Factorial
+5. Exit
+Enter your choice: Enter binary number: Decimal = 10
+
+===== LAB 6: RECURSION =====
+1. Binary to Decimal
+2. Tower of Hanoi
+3. Compare Fibonacci
+4. Factorial
+5. Exit
+Enter your choice: Program ended.
